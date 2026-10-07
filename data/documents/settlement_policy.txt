@@ -1,0 +1,12 @@
+FINTRADE SETTLEMENT POLICY
+
+1. Only valid trades may proceed to settlement.
+
+2. Trade value is calculated as:
+Quantity × Price
+
+3. Settlement fee is 0.2% of trade value.
+
+4. Settlement must be rejected when the trade status is invalid.
+
+5. Settlement transactions must be recorded in the settlements table.
